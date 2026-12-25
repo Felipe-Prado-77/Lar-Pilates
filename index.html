@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lar Pilates</title>
+</head>
+<body>
+
+  <header class="menu" id="menu">
+  <a href="#abertura" class="logo">
+    LAR <span>Pilates</span>
+  </a>
+
+  <nav class="menu-nav" id="menu-nav">
+    <a href="#conheça">O Método</a>
+    <a href="#historia-do-pilates">História</a>
+    <a href="#beneficios">Benefícios</a>
+    <a href="#contato">Contato</a>
+    <a href="#assine-ja" class="menu-cta-mobile">Assine já</a>
+  </nav>
+
+  <div class="menu-acoes">
+    <a href="#assine-ja" class="menu-cta">Assine já</a>
+
+    <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+</header>
+
+  <section class="hero-video" id="abertura">
+    <video class="video-fundo" autoplay muted loop playsinline>
+      <source src="/public/videos/Sequence 01.mp4" type="video/mp4">
+    </video>
+
+    <div class="hero-overlay">
+      <p class="hero-subtitulo">
+        MOVIMENTO • EQUILÍBRIO • BEM-ESTAR
+      </p>
+
+      <h1>
+        Descubra sua
+        <span id="palavra-dinamica">equilíbrio</span>
+      </h1>
+
+      <p class="texto-dinamico-menor">
+        Pilates com você,
+        <span id="frase-dinamica">na sua casa</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- FUNDO GRAINIENT COMPARTILHADO ENTRE O MÉTODO E A GALERIA -->
+  <div class="bloco-grainient">
+    <div class="bloco-grainient-bg" id="grainient-shared-bg"></div>
+
+    <section class="metodo" id="conheça">
+      <div class="metodo-container">
+        <div class="metodo-texto">
+          <p class="metodo-tag">O MÉTODO</p>
+          <h2>
+            Precisão e fluidez no <span>seu ritmo</span>
+          </h2>
+          <p class="metodo-descricao">
+            Aulas guiadas com foco em respiração, postura e fortalecimento profundo — pensadas para transformar qualquer espaço no seu estúdio particular.
+          </p>
+        </div>
+
+        <div class="metodo-video-wrapper">
+          <video controls playsinline preload="metadata" poster="/public/images/capa-metodo.jpg">
+            <source src="/public/videos/metodo.mp4" type="video/mp4">
+            Seu navegador não suporta a reprodução de vídeo.
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <section class="galeria" id="galeria">
+      <div class="galeria-header">
+        <p class="metodo-tag">NA PRÁTICA</p>
+        <h2>Movimento que <span>transforma</span></h2>
+      </div>
+
+      <div class="galeria-carousel-wrapper">
+        <div id="pilates-carousel"></div>
+      </div>
+    </section>
+  </div>
+
+  <section class="historia" id="historia-do-pilates">
+    <div class="historia-container">
+      <div class="historia-header">
+        <p class="historia-tag">ORIGEM E EVOLUÇÃO</p>
+        <h2>A História do <span>Pilates</span></h2>
+        <p class="historia-subtitulo">
+          De um método de reabilitação criado há mais de um século até a prática moderna de equilíbrio e bem-estar.
+        </p>
+      </div>
+
+      <div id="historia-accordion"></div>
+    </div>
+  </section>
+
+  <section class="beneficios" id="beneficios">
+  
+
+      <div class="beneficios-grid">
+        <!-- LISTA UNIFICADA DE BENEFÍCIOS -->
+        <div class="beneficios-tabs" role="tablist">
+          <button class="beneficio-tab ativo" data-index="0" role="tab" aria-selected="true">
+            <span class="tab-num">01</span>
+            <div class="tab-info">
+              <strong>Postura & Coluna</strong>
+              <span>Alinhamento real</span>
+            </div>
+            <span class="tab-progresso"></span>
+          </button>
+
+          <button class="beneficio-tab" data-index="1" role="tab" aria-selected="false">
+            <span class="tab-num">02</span>
+            <div class="tab-info">
+              <strong>Core & Força Profunda</strong>
+              <span>Sustentação e tônus</span>
+            </div>
+            <span class="tab-progresso"></span>
+          </button>
+
+          <button class="beneficio-tab" data-index="2" role="tab" aria-selected="false">
+            <span class="tab-num">03</span>
+            <div class="tab-info">
+              <strong>Mobilidade & Flexibilidade</strong>
+              <span>Movimentos fluidos</span>
+            </div>
+            <span class="tab-progresso"></span>
+          </button>
+
+          <button class="beneficio-tab" data-index="3" role="tab" aria-selected="false">
+            <span class="tab-num">04</span>
+            <div class="tab-info">
+              <strong>Respiração & Mente</strong>
+              <span>Alívio do estresse</span>
+            </div>
+            <span class="tab-progresso"></span>
+          </button>
+
+          <button class="beneficio-tab" data-index="4" role="tab" aria-selected="false">
+            <span class="tab-num">05</span>
+            <div class="tab-info">
+              <strong>Rotina Sem Impacto</strong>
+              <span>No seu ritmo</span>
+            </div>
+            <span class="tab-progresso"></span>
+          </button>
+        </div>
+
+        <!-- CARD VISUAL QUE MUDA DE FOTO E CONTEÚDO -->
+        <!-- CARD VISUAL QUE MUDA DE FOTO E CONTEÚDO -->
+       <div class="beneficios-showcase" id="beneficios-showcase">
+         <div class="showcase-fotos">
+           <img src="/public/imagens/Pilates1.jpg" alt="Postura e Coluna" class="showcase-img ativa">
+           <img src="/public/imagens/Pilates2.jpg" alt="Core e Força Profunda" class="showcase-img">
+           <img src="/public/imagens/Pilates3.jpg" alt="Mobilidade e Flexibilidade" class="showcase-img">
+           <img src="/public/imagens/Pilates4.jpg" alt="Respiração e Mente" class="showcase-img">
+           <img src="/public/imagens/Pilates5.jpg" alt="Rotina Sem Impacto" class="showcase-img">
+         </div>
+       
+         <div class="showcase-conteudo" id="showcase-conteudo">
+           <h3 id="showcase-titulo">Postura & Coluna</h3>
+           <p id="showcase-descricao">
+             Menos tensões na lombar e ombros com alinhamento real no dia a dia.
+           </p>
+         </div>
+       </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="planos" id="assine-ja">
+  <div class="bloco-grainient-bg" id="planos-bg"></div>
+
+  <!-- TEXTO CURVO MOTIVACIONAL -->
+  <div class="planos-loop-wrapper">
+    <div id="planos-loop"></div>
+  </div>
+
+  <div class="planos-container">
+    <div class="planos-header">
+      <p class="metodo-tag">COMECE HOJE</p>
+      <h2>Escolha o plano ideal para o <span>seu ritmo</span></h2>
+      <p class="planos-subtitulo">
+        Acesso imediato a todas as aulas guiadas, do iniciante ao avançado, para praticar no conforto da sua casa.
+      </p>
+    </div>
+
+    <div class="planos-grid">
+      <!-- PLANO MENSAL (DOURADO APAGADO) -->
+      <article class="plano-card plano-mensal">
+        <div class="plano-topo">
+          <span class="plano-label">Flexibilidade</span>
+          <h3>Plano Mensal</h3>
+          <p class="plano-resumo">Ideal para experimentar a rotina sem compromisso longo.</p>
+        </div>
+
+        <div class="plano-preco">
+          <span class="moeda">R$</span>
+          <strong>79</strong>
+          <span class="periodo">,90 /mês</span>
+        </div>
+
+        <ul class="plano-lista">
+          <li>Acesso ilimitado a todas as aulas</li>
+          <li>Novos treinos toda semana</li>
+          <li>Aulas de 15 a 35 minutos</li>
+          <li>Cancele quando quiser</li>
+        </ul>
+
+        <a href="#contato" class="plano-btn plano-btn--mensal">Assinar Mensal</a>
+        <span class="plano-garantia">7 dias de garantia incondicional</span>
+      </article>
+
+      <!-- PLANO ANUAL (DESTAQUE OURO BRILHANTE) -->
+      <article class="plano-card plano-anual">
+        <span class="plano-selo">Mais escolhido · Economize 40%</span>
+
+        <div class="plano-topo">
+          <span class="plano-label">Transformação completa</span>
+          <h3>Plano Anual</h3>
+          <p class="plano-resumo">O melhor custo-benefício para construir constância o ano todo.</p>
+        </div>
+
+        <div class="plano-preco">
+          <span class="preco-antigo">de R$ 958,80 por</span>
+          <div class="preco-linha">
+            <span class="moeda">12x R$</span>
+            <strong>47</strong>
+            <span class="periodo">,90</span>
+          </div>
+          <span class="preco-avista">ou R$ 574,80 à vista</span>
+        </div>
+
+        <ul class="plano-lista">
+          <li>Tudo do plano mensal liberado</li>
+          <li>Trilhas guiadas de postura, core e mobilidade</li>
+          <li>Acesso em celular, tablet, notebook e TV</li>
+          <li>Suporte prioritário para dúvidas</li>
+          <li>30 dias de garantia para testar sem risco</li>
+        </ul>
+
+        <a href="#contato" class="plano-btn plano-btn--anual">Quero o Plano Anual</a>
+        <span class="plano-garantia">30 dias de garantia incondicional</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+  <section class="plataformas" id="plataformas">
+  <div class="bloco-grainient-bg" id="plataformas-bg"></div>
+
+  <div class="plataformas-container">
+    <div class="plataformas-header">
+      <p class="metodo-tag">MULTI-PLATAFORMA</p>
+      <h2>Pratique de <span>qualquer lugar</span></h2>
+    </div>
+
+    <!-- ...resto dos dispositivos igual... -->
+
+    <div class="plataformas-palco" id="plataformas-palco">
+      <!-- NOTEBOOK (ESQUERDA) -->
+      <div class="device device-notebook">
+        <div class="device-screen">
+          <img src="/public/imagens/Pilates2.jpg" alt="Notebook">
+        </div>
+        <div class="notebook-base"></div>
+        <span class="device-nome">Notebook</span>
+      </div>
+
+      <!-- SMART TV (CENTRO — FICA NA FRENTE) -->
+      <div class="device device-tv">
+        <div class="device-screen">
+          <img src="/public/imagens/Pilates1.jpg" alt="Smart TV">
+        </div>
+        <div class="tv-stand"></div>
+        <span class="device-nome">Smart TV</span>
+      </div>
+
+      <!-- TABLET (DIREITA) -->
+      <div class="device device-tablet">
+        <div class="device-screen">
+          <img src="/public/imagens/Pilates3.jpg" alt="Tablet">
+        </div>
+        <span class="device-nome">Tablet</span>
+      </div>
+
+      <!-- CELULAR (EXTREMA DIREITA) -->
+      <div class="device device-celular">
+        <div class="device-notch"></div>
+        <div class="device-screen">
+          <img src="/public/imagens/Pilates4.jpg" alt="Celular">
+        </div>
+        <span class="device-nome">Celular</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="rodape" id="contato">
+  <div class="rodape-container">
+    <div class="rodape-grid">
+      <!-- MARCA -->
+      <div class="rodape-marca">
+        <a href="#abertura" class="rodape-logo">LAR PILATES</a>
+        <p class="rodape-descricao">
+          Movimento, respiração e equilíbrio guiados para transformar qualquer espaço no seu estúdio particular.
+        </p>
+        <div class="rodape-redes">
+          <a href="#" aria-label="Instagram">Instagram</a>
+          <a href="#" aria-label="YouTube">YouTube</a>
+          <a href="#" aria-label="WhatsApp">WhatsApp</a>
+        </div>
+      </div>
+
+      <!-- NAVEGAÇÃO -->
+      <div class="rodape-coluna">
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="#conheça">O Método</a></li>
+          <li><a href="#galeria">Na Prática</a></li>
+          <li><a href="#historia-do-pilates">História do Pilates</a></li>
+          <li><a href="#beneficios">Benefícios</a></li>
+          <li><a href="#assine-ja">Planos</a></li>
+        </ul>
+      </div>
+
+      <!-- ATENDIMENTO -->
+      <div class="rodape-coluna">
+        <h4>Contato & Suporte</h4>
+        <ul>
+          <li><a href="mailto:contato@larpilates.com.br">contato@larpilates.com.br</a></li>
+          <li><a href="https://wa.me/5500000000000" target="_blank" rel="noopener">Atendimento via WhatsApp</a></li>
+          <li class="rodape-horario">Seg. a Sex. · 08h às 18h</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="rodape-base">
+      <p class="rodape-aviso">
+        Consulte um profissional de saúde antes de iniciar qualquer rotina de exercícios. Os resultados variam de acordo com a constância e o ritmo de cada praticante.
+      </p>
+
+      <div class="rodape-copy">
+        <span>© 2026 Lar Pilates. Todos os direitos reservados.</span>
+        <div class="rodape-links-legais">
+          <a href="#">Termos de Uso</a>
+          <a href="#">Privacidade</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
